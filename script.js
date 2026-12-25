@@ -1,0 +1,2 @@
+const KEY='bmi-calculator';function load(f){try{return JSON.parse(localStorage.getItem(KEY))??f}catch{return f}}function save(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch{}}
+a.onclick=()=>{if(!(+w.value>0&&+h.value>0))return out.textContent='Enter weight and height';let b=+(w.value/(h.value/100)**2).toFixed(1);out.textContent=b+' ('+(b<18.5?'Underweight':b<25?'Normal':b<30?'Overweight':'Obese')+')'}
